@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_URL = "https://seedance-studio.example";
+const SITE_URL = "https://seedance-studio.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

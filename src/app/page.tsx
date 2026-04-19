@@ -14,7 +14,7 @@ import { Footer } from "@/components/footer";
 const DEMO_VIDEO =
   "https://v3b.fal.media/files/b/0a96e7d6/7h17x4Yd4kzqyikCCFaPs_video.mp4";
 
-const SITE_URL = "https://seedance-studio.example";
+const SITE_URL = "https://seedance-studio.vercel.app";
 
 export default function HomePage() {
   const jsonLd = {
@@ -72,7 +72,7 @@ export default function HomePage() {
                   <ArrowRight className="size-4" />
                 </Link>
                 <a
-                  href="#"
+                  href="https://github.com/rodneyhoke/seedance-studio"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-secondary btn-lg focus-ring"

@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://seedance-studio.example/sitemap.xml",
+    sitemap: "https://seedance-studio.vercel.app/sitemap.xml",
   };
 }

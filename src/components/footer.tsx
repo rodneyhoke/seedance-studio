@@ -81,7 +81,7 @@ export function Footer() {
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-[color:var(--foreground)] hover:text-[color:var(--accent)]">
+                  <a href="https://github.com/rodneyhoke/seedance-studio" className="text-[color:var(--foreground)] hover:text-[color:var(--accent)]">
                     GitHub
                   </a>
                 </li>

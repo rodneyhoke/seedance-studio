@@ -12,7 +12,7 @@ type Props = {
   repoUrl?: string;
 };
 
-export function TopBar({ active, repoUrl = "#" }: Props) {
+export function TopBar({ active, repoUrl = "https://github.com/rodneyhoke/seedance-studio" }: Props) {
   const { open } = useSettings();
   const [theme, setTheme] = useState<Theme>("dark");
 
