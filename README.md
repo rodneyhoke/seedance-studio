@@ -3,8 +3,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-22c55e)
-
-![Seedance Studio](public/og-preview.png)
+<img width="1383" height="1156" alt="image" src="https://github.com/user-attachments/assets/49fd73ab-6fd4-454d-9057-791435f9a26b" />
 
 Seedance Studio is a polished single-purpose web app for turning text prompts and reference images into 4 to 15 second videos using the ByteDance **Seedance 2.0 API** on **fal.ai**. It is a clean frontend, not a marketing site or a blog. You land on the studio, type a prompt, adjust a small set of parameters, and watch a **text-to-video** or **image-to-video** render come back with native audio. The project is open source under MIT, built with **Next.js** 15, React 19, Tailwind CSS v4, and the official `@fal-ai/client` SDK.
 
